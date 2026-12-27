@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="28" role="img" aria-label="Language: English">
+  <title>Language: English</title>
+  <rect width="56" height="28" fill="#555"/>
+  <rect x="56" width="84" height="28" fill="#2563eb"/>
+  <g fill="#fff" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle">
+    <text x="28" y="17.5" textLength="32">LANG</text>
+    <text x="98" y="17.5" textLength="59" font-weight="bold">ENGLISH</text>
+  </g>
+</svg>

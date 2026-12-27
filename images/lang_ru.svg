@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="28" role="img" aria-label="Язык: русский">
+  <title>Язык: русский</title>
+  <rect width="58" height="28" fill="#555"/>
+  <rect x="58" width="86" height="28" fill="#2563eb"/>
+  <g fill="#fff" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle">
+    <text x="29" y="17.5" textLength="34">ЯЗЫК</text>
+    <text x="101" y="17.5" textLength="62" font-weight="bold">РУССКИЙ</text>
+  </g>
+</svg>
